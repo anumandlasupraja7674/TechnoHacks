@@ -1,0 +1,17 @@
+========================================
+   Welcome to TechnoHacks!
+========================================
+
+This is a sample text file for Task 5: Basic File Handling.
+
+Java File Handling allows you to:
+1. Read from files
+2. Write to files
+3. Create and delete files
+4. Work with file metadata
+
+Mentor: Sandip Gavit
+Organization: TechnoHacks
+
+Thank you for learning Java with us!
+========================================
